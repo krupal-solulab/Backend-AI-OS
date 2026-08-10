@@ -16,6 +16,8 @@ from core.integrations.router import router as integrations_router
 from verticals.es.router import router as es_router
 from verticals.mga.router import router as mga_router
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Insurance OS Backend", version="0.0.0")
 
 # Dev-only: the Lovable-managed frontend's sandbox dev server is pinned to port 8080
